@@ -77,3 +77,4 @@ skills/ai-agent-platforms/run-plans/nrp-branch-consolidation	the-robot-lives-ski
 skills/ai-agent-platforms/run-plans/nrp-ci-pipeline	the-robot-lives-skills/nrp-ci-pipeline	private	main	da1def54db677a9f03d220359e4043147c031a7f
 skills/ai-agent-platforms/run-plans/nrp-code-audit	the-robot-lives-skills/nrp-code-audit	private	main	fd8f8fc8d4789706fc29ea64404878ca326c71f0
 skills/ai-agent-platforms/run-plans/nrp-content-pipeline	the-robot-lives-skills/nrp-content-pipeline	private	main	723139b19b301e2466f39472f2643064ece50d0f
+skills/ai-agent-platforms/run-plans/nrp-coverage-campaign	the-robot-lives-skills/nrp-coverage-campaign	private	main	150d5c62a4b330c5f526f1d31e47c23221d797d1
