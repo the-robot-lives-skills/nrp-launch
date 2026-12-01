@@ -1,6 +1,6 @@
 # nrp-launch
 
-Executable run plan (noizu.run-plan/v1) that takes a demoable product from settled positioning through a staged launch: dated T-30→T+7 checklist, UTM-tagged announcement set, soft-launch feedback loop, live announcement record, and a T+7 retro with actual-vs-target metrics.
+Executable run plan (nrp.run-plan/v1) that takes a demoable product from settled positioning through a staged launch: dated T-30→T+7 checklist, UTM-tagged announcement set, soft-launch feedback loop, live announcement record, and a T+7 retro with actual-vs-target metrics.
 
 ## Install
 

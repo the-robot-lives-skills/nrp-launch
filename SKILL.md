@@ -1,7 +1,7 @@
 ---
 name: nrp-launch
 description: >
-  Executable run plan (noizu.run-plan/v1) that takes a demoable product from settled
+  Executable run plan (nrp.run-plan/v1) that takes a demoable product from settled
   positioning through a staged launch: dated T-30→T+7 checklist, UTM-tagged announcement
   set, soft-launch feedback loop, live announcement record, and a T+7 retro with
   actual-vs-target metrics. Hard user gates on campaign creative and on publishing.
@@ -17,7 +17,7 @@ Phase 0 Position (1 week) · Phase 1 Prepare (T-30 → T-7) · Phase 2 Soft (T-7
 Phase 3 Main (T-0 → T+3) · Phase 4 Sustain (T+7 →) — as five milestone gates with
 evidence-backed exits.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume. Draft at 0.1.0.
 

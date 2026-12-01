@@ -28,7 +28,7 @@ ships, and the fallbacks when the skill or CLI is missing.
    nudges): composition, palette, type feel, mood. Each direction gets a one-line
    rationale tied to the positioning (s2), not to taste.
 2. **Prepare `.media.prompt` prompts** — one per direction. Author them with
-   **media-generator** conventions; `generate-media-prompt` CLI first, npl-mcp media
+   **media-generator** conventions; `generate-media-prompt` CLI first, MCP media
    tool when live, inline SVG/HTML fallback with a disclosed downgrade.
 3. **USER APPROVAL — the hard gate.** Present directions + prompts to the user. Proceed
    only with the user-selected direction. Approval of plan + prompts together, not
